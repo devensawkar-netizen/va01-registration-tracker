@@ -1,0 +1,50 @@
+name: Monthly VA-01 update
+
+on:
+  schedule:
+    - cron: "17 14 15 * *"   # 15th of each month, ~9:17am Eastern (10:17 during DST)
+  workflow_dispatch:
+    inputs:
+      backfill_from:
+        description: "Backfill from this year (e.g. 2024); leave blank for latest month only"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch reports
+        run: |
+          if [ -n "${{ github.event.inputs.backfill_from }}" ]; then
+            python scripts/fetch.py --backfill "${{ github.event.inputs.backfill_from }}"
+          else
+            python scripts/fetch.py
+          fi
+      - run: python scripts/parse.py
+      - run: python scripts/build_site.py
+      - name: Commit new data
+        run: |
+          git config user.name "va01-tracker bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data.json
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%Y-%m-%d)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
