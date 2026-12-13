@@ -87,7 +87,7 @@ def parse_csv(path):
             dm = re.search(r"(\d{1,2})\s*$", r[dist])
             if not dm or f"CON {int(dm.group(1)):02d}" != DISTRICT:
                 continue
-            lm = re.match(r"\s*(\d{3})\s*-?\s*(.*)", r[loc])
+            lm = re.match(r"\s*(?:Locality:\s*)?(\d{3})\s*-?\s*(.*)", r[loc])
             try:
                 a, i = n(r[act].strip() or "0"), n(r[ina].strip() or "0")
             except ValueError:

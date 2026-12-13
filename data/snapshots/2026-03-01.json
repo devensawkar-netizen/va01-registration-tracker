@@ -3,8 +3,8 @@
 "district": "CON 01",
 "precincts": [
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0304",
 "precinct": "304 - Winfrees Store",
 "active": 2895,
@@ -12,8 +12,8 @@
 "total": 2951
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0306",
 "precinct": "306 - Winterpock",
 "active": 4110,
@@ -21,8 +21,8 @@
 "total": 4182
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0307",
 "precinct": "307 - Cosby",
 "active": 3774,
@@ -30,8 +30,8 @@
 "total": 3902
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0309",
 "precinct": "309 - Skinquarter",
 "active": 3764,
@@ -39,8 +39,8 @@
 "total": 3858
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0313",
 "precinct": "313 - Woolridge South",
 "active": 3659,
@@ -48,8 +48,8 @@
 "total": 3779
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0315",
 "precinct": "315 - Bailey Bridge",
 "active": 3994,
@@ -57,8 +57,8 @@
 "total": 4094
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0316",
 "precinct": "316 - Spring Run",
 "active": 3587,
@@ -66,8 +66,8 @@
 "total": 3695
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0319",
 "precinct": "319 - Magnolia",
 "active": 7331,
@@ -75,8 +75,8 @@
 "total": 7538
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0320",
 "precinct": "320 - Dry Creek",
 "active": 6102,
@@ -84,8 +84,8 @@
 "total": 6266
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0321",
 "precinct": "321 - Claypoint",
 "active": 3017,
@@ -93,8 +93,8 @@
 "total": 3204
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0322",
 "precinct": "322 - Hensley",
 "active": 4811,
@@ -102,8 +102,8 @@
 "total": 4917
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0401",
 "precinct": "401 - Harbour Pointe",
 "active": 2262,
@@ -111,8 +111,8 @@
 "total": 2317
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0402",
 "precinct": "402 - Genito",
 "active": 79,
@@ -120,8 +120,8 @@
 "total": 84
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0403",
 "precinct": "403 - Brandermill",
 "active": 3794,
@@ -129,8 +129,8 @@
 "total": 3905
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0410",
 "precinct": "410 - Wagstaff",
 "active": 771,
@@ -138,8 +138,8 @@
 "total": 799
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0411",
 "precinct": "411 - Swift Creek",
 "active": 3188,
@@ -147,8 +147,8 @@
 "total": 3283
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0412",
 "precinct": "412 - Clover Hill",
 "active": 4707,
@@ -156,8 +156,8 @@
 "total": 4871
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0413",
 "precinct": "413 - Shenandoah",
 "active": 2969,
@@ -165,8 +165,8 @@
 "total": 3077
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0415",
 "precinct": "415 - Evergreen",
 "active": 3634,
@@ -174,8 +174,8 @@
 "total": 3724
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0418",
 "precinct": "418 - Woolridge North",
 "active": 2290,
@@ -183,8 +183,8 @@
 "total": 2360
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0419",
 "precinct": "419 - North Courthouse",
 "active": 2527,
@@ -192,8 +192,8 @@
 "total": 2617
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0420",
 "precinct": "420 - New Tomahawk",
 "active": 3301,
@@ -201,8 +201,8 @@
 "total": 3400
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0421",
 "precinct": "421 - Lucks Lane",
 "active": 4585,
@@ -210,8 +210,8 @@
 "total": 4712
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0422",
 "precinct": "422 - Otterdale",
 "active": 5516,
@@ -219,8 +219,8 @@
 "total": 5725
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0503",
 "precinct": "503 - Midlothian",
 "active": 4699,
@@ -228,8 +228,8 @@
 "total": 4878
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0504",
 "precinct": "504 - Robious",
 "active": 5185,
@@ -237,8 +237,8 @@
 "total": 5298
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0505",
 "precinct": "505 - Bon Air",
 "active": 3121,
@@ -246,8 +246,8 @@
 "total": 3201
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0506",
 "precinct": "506 - Greenfield",
 "active": 3261,
@@ -255,8 +255,8 @@
 "total": 3351
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0507",
 "precinct": "507 - Salisbury",
 "active": 4276,
@@ -264,8 +264,8 @@
 "total": 4349
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0508",
 "precinct": "508 - Belgrade",
 "active": 4088,
@@ -273,8 +273,8 @@
 "total": 4221
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0509",
 "precinct": "509 - Cranbeck",
 "active": 2409,
@@ -282,8 +282,8 @@
 "total": 2549
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0510",
 "precinct": "510 - Sycamore",
 "active": 1442,
@@ -291,8 +291,8 @@
 "total": 1469
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0511",
 "precinct": "511 - Black Heath",
 "active": 2067,
@@ -300,8 +300,8 @@
 "total": 2109
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0514",
 "precinct": "514 - Watkins",
 "active": 4122,
@@ -309,8 +309,8 @@
 "total": 4227
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0517",
 "precinct": "517 - Roseland",
 "active": 3035,
@@ -318,8 +318,8 @@
 "total": 3101
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0518",
 "precinct": "518 - Midlothian North",
 "active": 4244,
@@ -327,8 +327,8 @@
 "total": 4421
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0520",
 "precinct": "520 - Walton Park",
 "active": 2133,
@@ -336,8 +336,8 @@
 "total": 2196
 },
 {
-"locality_code": "Locality: 041 CHESTERFIELD COUNTY",
-"locality": "Locality: 041 Chesterfield County",
+"locality_code": "041",
+"locality": "Chesterfield County",
 "precinct_code": "0521",
 "precinct": "521 - Rockaway",
 "active": 3954,
@@ -345,8 +345,8 @@
 "total": 4040
 },
 {
-"locality_code": "Locality: 057 ESSEX COUNTY",
-"locality": "Locality: 057 Essex County",
+"locality_code": "057",
+"locality": "Essex County",
 "precinct_code": "0101",
 "precinct": "101 - Greater Tappahannock",
 "active": 1860,
@@ -354,8 +354,8 @@
 "total": 1975
 },
 {
-"locality_code": "Locality: 057 ESSEX COUNTY",
-"locality": "Locality: 057 Essex County",
+"locality_code": "057",
+"locality": "Essex County",
 "precinct_code": "0201",
 "precinct": "201 - North",
 "active": 2147,
@@ -363,8 +363,8 @@
 "total": 2220
 },
 {
-"locality_code": "Locality: 057 ESSEX COUNTY",
-"locality": "Locality: 057 Essex County",
+"locality_code": "057",
+"locality": "Essex County",
 "precinct_code": "0301",
 "precinct": "301 - South",
 "active": 2160,
@@ -372,8 +372,8 @@
 "total": 2220
 },
 {
-"locality_code": "Locality: 057 ESSEX COUNTY",
-"locality": "Locality: 057 Essex County",
+"locality_code": "057",
+"locality": "Essex County",
 "precinct_code": "0401",
 "precinct": "401 - Central",
 "active": 2104,
@@ -381,8 +381,8 @@
 "total": 2166
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0101",
 "precinct": "101 - Harcum",
 "active": 2279,
@@ -390,8 +390,8 @@
 "total": 2333
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0102",
 "precinct": "102 - Salem",
 "active": 1927,
@@ -399,8 +399,8 @@
 "total": 1973
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0103",
 "precinct": "103 - Peasley",
 "active": 1690,
@@ -408,8 +408,8 @@
 "total": 1725
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0201",
 "precinct": "201 - Courthouse",
 "active": 2471,
@@ -417,8 +417,8 @@
 "total": 2522
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0202",
 "precinct": "202 - Botetourt",
 "active": 3570,
@@ -426,8 +426,8 @@
 "total": 3672
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0301",
 "precinct": "301 - White Marsh",
 "active": 3831,
@@ -435,8 +435,8 @@
 "total": 3933
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0302",
 "precinct": "302 - Roanes",
 "active": 2575,
@@ -444,8 +444,8 @@
 "total": 2644
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0401",
 "precinct": "401 - Hayes",
 "active": 3264,
@@ -453,8 +453,8 @@
 "total": 3390
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0402",
 "precinct": "402 - Sarahs Creek",
 "active": 2630,
@@ -462,8 +462,8 @@
 "total": 2726
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0501",
 "precinct": "501 - Achilles",
 "active": 3709,
@@ -471,8 +471,8 @@
 "total": 3804
 },
 {
-"locality_code": "Locality: 073 GLOUCESTER COUNTY",
-"locality": "Locality: 073 Gloucester County",
+"locality_code": "073",
+"locality": "Gloucester County",
 "precinct_code": "0502",
 "precinct": "502 - Walker",
 "active": 2566,
@@ -480,8 +480,8 @@
 "total": 2640
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0101",
 "precinct": "101 - Ashland",
 "active": 2140,
@@ -489,8 +489,8 @@
 "total": 2222
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0104",
 "precinct": "104 - Sliding Hill",
 "active": 2246,
@@ -498,8 +498,8 @@
 "total": 2310
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0105",
 "precinct": "105 - Berkley",
 "active": 2368,
@@ -507,8 +507,8 @@
 "total": 2560
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0106",
 "precinct": "106 - Kersey Creek",
 "active": 1256,
@@ -516,8 +516,8 @@
 "total": 1286
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0108",
 "precinct": "108 - Honey Meadows",
 "active": 3168,
@@ -525,8 +525,8 @@
 "total": 3230
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0206",
 "precinct": "206 - Courthouse",
 "active": 2523,
@@ -534,8 +534,8 @@
 "total": 2577
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0208",
 "precinct": "208 - Oak Knoll",
 "active": 2079,
@@ -543,8 +543,8 @@
 "total": 2132
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0210",
 "precinct": "210 - Oak Hill",
 "active": 1083,
@@ -552,8 +552,8 @@
 "total": 1095
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0301",
 "precinct": "301 - Clay",
 "active": 2547,
@@ -561,8 +561,8 @@
 "total": 2599
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0303",
 "precinct": "303 - Shady Grove",
 "active": 2641,
@@ -570,8 +570,8 @@
 "total": 2702
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0304",
 "precinct": "304 - Atlee",
 "active": 3127,
@@ -579,8 +579,8 @@
 "total": 3196
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0305",
 "precinct": "305 - Cool Spring",
 "active": 2561,
@@ -588,8 +588,8 @@
 "total": 2644
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0306",
 "precinct": "306 - Rutland",
 "active": 2211,
@@ -597,8 +597,8 @@
 "total": 2264
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0401",
 "precinct": "401 - Battlefield",
 "active": 2797,
@@ -606,8 +606,8 @@
 "total": 2841
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0403",
 "precinct": "403 - Cold Harbor",
 "active": 4047,
@@ -615,8 +615,8 @@
 "total": 4162
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0404",
 "precinct": "404 - Black Creek",
 "active": 1789,
@@ -624,8 +624,8 @@
 "total": 1828
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0405",
 "precinct": "405 - Pebble Creek",
 "active": 1704,
@@ -633,8 +633,8 @@
 "total": 1739
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0407",
 "precinct": "407 - Old Church",
 "active": 1947,
@@ -642,8 +642,8 @@
 "total": 1984
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0502",
 "precinct": "502 - Rural Point",
 "active": 2982,
@@ -651,8 +651,8 @@
 "total": 3060
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0503",
 "precinct": "503 - Newman",
 "active": 2311,
@@ -660,8 +660,8 @@
 "total": 2374
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0504",
 "precinct": "504 - Studley",
 "active": 1725,
@@ -669,8 +669,8 @@
 "total": 1756
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0505",
 "precinct": "505 - Totopotomoy",
 "active": 688,
@@ -678,8 +678,8 @@
 "total": 696
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0506",
 "precinct": "506 - Georgetown",
 "active": 2394,
@@ -687,8 +687,8 @@
 "total": 2439
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0507",
 "precinct": "507 - Laurel Meadow",
 "active": 2544,
@@ -696,8 +696,8 @@
 "total": 2602
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0601",
 "precinct": "601 - Village",
 "active": 3366,
@@ -705,8 +705,8 @@
 "total": 3441
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0602",
 "precinct": "602 - Lee Davis",
 "active": 2759,
@@ -714,8 +714,8 @@
 "total": 2823
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0603",
 "precinct": "603 - Mechanicsville",
 "active": 3048,
@@ -723,8 +723,8 @@
 "total": 3182
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0604",
 "precinct": "604 - Hanover Grove",
 "active": 2879,
@@ -732,8 +732,8 @@
 "total": 2983
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0701",
 "precinct": "701 - Farrington",
 "active": 2717,
@@ -741,8 +741,8 @@
 "total": 2766
 },
 {
-"locality_code": "Locality: 085 HANOVER COUNTY",
-"locality": "Locality: 085 Hanover County",
+"locality_code": "085",
+"locality": "Hanover County",
 "precinct_code": "0704",
 "precinct": "704 - Elmont",
 "active": 3782,
@@ -750,8 +750,8 @@
 "total": 3856
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0101",
 "precinct": "101 - Coalpit",
 "active": 4217,
@@ -759,8 +759,8 @@
 "total": 4335
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0103",
 "precinct": "103 - Glen Allen",
 "active": 4690,
@@ -768,8 +768,8 @@
 "total": 4812
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0107",
 "precinct": "107 - Hungary Creek",
 "active": 3853,
@@ -777,8 +777,8 @@
 "total": 3940
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0108",
 "precinct": "108 - Hunton",
 "active": 1073,
@@ -786,8 +786,8 @@
 "total": 1102
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0110",
 "precinct": "110 - Longan",
 "active": 4024,
@@ -795,8 +795,8 @@
 "total": 4190
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0112",
 "precinct": "112 - Monument Hills",
 "active": 1079,
@@ -804,8 +804,8 @@
 "total": 1128
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0113",
 "precinct": "113 - Springfield",
 "active": 3818,
@@ -813,8 +813,8 @@
 "total": 3995
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0114",
 "precinct": "114 - Staples Mill",
 "active": 3306,
@@ -822,8 +822,8 @@
 "total": 3365
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0211",
 "precinct": "211 - Greenwood",
 "active": 935,
@@ -831,8 +831,8 @@
 "total": 963
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0216",
 "precinct": "216 - Longdale",
 "active": 3455,
@@ -840,8 +840,8 @@
 "total": 3553
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0219",
 "precinct": "219 - Mountain",
 "active": 890,
@@ -849,8 +849,8 @@
 "total": 922
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0220",
 "precinct": "220 - North Park",
 "active": 976,
@@ -858,8 +858,8 @@
 "total": 1019
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0222",
 "precinct": "222 - Randolph",
 "active": 348,
@@ -867,8 +867,8 @@
 "total": 354
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0226",
 "precinct": "226 - Yellow Tavern",
 "active": 4125,
@@ -876,8 +876,8 @@
 "total": 4254
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0301",
 "precinct": "301 - Causeway",
 "active": 2766,
@@ -885,8 +885,8 @@
 "total": 2914
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0302",
 "precinct": "302 - Cedarfield",
 "active": 2681,
@@ -894,8 +894,8 @@
 "total": 2747
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0303",
 "precinct": "303 - Colonial Trail",
 "active": 2906,
@@ -903,8 +903,8 @@
 "total": 3079
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0304",
 "precinct": "304 - Innsbrook",
 "active": 2533,
@@ -912,8 +912,8 @@
 "total": 2599
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0305",
 "precinct": "305 - Jackson Davis",
 "active": 1833,
@@ -921,8 +921,8 @@
 "total": 1887
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0306",
 "precinct": "306 - Nuckols Farm",
 "active": 3854,
@@ -930,8 +930,8 @@
 "total": 3975
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0307",
 "precinct": "307 - Pocahontas",
 "active": 3460,
@@ -939,8 +939,8 @@
 "total": 3671
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0308",
 "precinct": "308 - Ridge",
 "active": 1545,
@@ -948,8 +948,8 @@
 "total": 1599
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0309",
 "precinct": "309 - Rivers Edge",
 "active": 3534,
@@ -957,8 +957,8 @@
 "total": 3645
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0310",
 "precinct": "310 - Sadler",
 "active": 3888,
@@ -966,8 +966,8 @@
 "total": 4008
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0311",
 "precinct": "311 - Shady Grove",
 "active": 3741,
@@ -975,8 +975,8 @@
 "total": 3892
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0312",
 "precinct": "312 - Short Pump",
 "active": 2682,
@@ -984,8 +984,8 @@
 "total": 2750
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0313",
 "precinct": "313 - Stoney Run",
 "active": 4184,
@@ -993,8 +993,8 @@
 "total": 4338
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0314",
 "precinct": "314 - Three Chopt",
 "active": 2507,
@@ -1002,8 +1002,8 @@
 "total": 2579
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0315",
 "precinct": "315 - Tucker",
 "active": 4368,
@@ -1011,8 +1011,8 @@
 "total": 4692
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0401",
 "precinct": "401 - Crestview",
 "active": 2688,
@@ -1020,8 +1020,8 @@
 "total": 2800
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0402",
 "precinct": "402 - Derbyshire",
 "active": 1991,
@@ -1029,8 +1029,8 @@
 "total": 2031
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0403",
 "precinct": "403 - Freeman",
 "active": 2351,
@@ -1038,8 +1038,8 @@
 "total": 2439
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0404",
 "precinct": "404 - Gayton",
 "active": 3379,
@@ -1047,8 +1047,8 @@
 "total": 3439
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0405",
 "precinct": "405 - Godwin",
 "active": 2423,
@@ -1056,8 +1056,8 @@
 "total": 2471
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0406",
 "precinct": "406 - Lakewood",
 "active": 2263,
@@ -1065,8 +1065,8 @@
 "total": 2323
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0407",
 "precinct": "407 - Lauderdale",
 "active": 2847,
@@ -1074,8 +1074,8 @@
 "total": 2998
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0408",
 "precinct": "408 - Maybeury",
 "active": 2558,
@@ -1083,8 +1083,8 @@
 "total": 2641
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0409",
 "precinct": "409 - Mooreland",
 "active": 1743,
@@ -1092,8 +1092,8 @@
 "total": 1782
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0410",
 "precinct": "410 - Pemberton",
 "active": 2885,
@@ -1101,8 +1101,8 @@
 "total": 3028
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0411",
 "precinct": "411 - Pinchbeck",
 "active": 3378,
@@ -1110,8 +1110,8 @@
 "total": 3511
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0412",
 "precinct": "412 - Quioccasin",
 "active": 3064,
@@ -1119,8 +1119,8 @@
 "total": 3174
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0413",
 "precinct": "413 - Ridgefield",
 "active": 3368,
@@ -1128,8 +1128,8 @@
 "total": 3443
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0414",
 "precinct": "414 - Rollingwood",
 "active": 1983,
@@ -1137,8 +1137,8 @@
 "total": 2019
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0415",
 "precinct": "415 - Skipwith",
 "active": 1920,
@@ -1146,8 +1146,8 @@
 "total": 1999
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0416",
 "precinct": "416 - Spottswood",
 "active": 1148,
@@ -1155,8 +1155,8 @@
 "total": 1179
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0417",
 "precinct": "417 - Tuckahoe",
 "active": 3900,
@@ -1164,8 +1164,8 @@
 "total": 4010
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0418",
 "precinct": "418 - Welborne",
 "active": 2291,
@@ -1173,8 +1173,8 @@
 "total": 2432
 },
 {
-"locality_code": "Locality: 087 HENRICO COUNTY",
-"locality": "Locality: 087 Henrico County",
+"locality_code": "087",
+"locality": "Henrico County",
 "precinct_code": "0419",
 "precinct": "419 - West End",
 "active": 2809,
@@ -1182,8 +1182,8 @@
 "total": 2907
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0101",
 "precinct": "101 - Berkeley A",
 "active": 4632,
@@ -1191,8 +1191,8 @@
 "total": 4761
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0102",
 "precinct": "102 - Berkeley B",
 "active": 3145,
@@ -1200,8 +1200,8 @@
 "total": 3242
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0103",
 "precinct": "103 - Berkeley C",
 "active": 3171,
@@ -1209,8 +1209,8 @@
 "total": 3277
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0104",
 "precinct": "104- Berkeley D",
 "active": 1422,
@@ -1218,8 +1218,8 @@
 "total": 1467
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0201",
 "precinct": "201 - Jamestown A",
 "active": 2308,
@@ -1227,8 +1227,8 @@
 "total": 2406
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0202",
 "precinct": "202 - Jamestown B",
 "active": 3484,
@@ -1236,8 +1236,8 @@
 "total": 3712
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0203",
 "precinct": "203 - Jamestown C",
 "active": 2943,
@@ -1245,8 +1245,8 @@
 "total": 3162
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0204",
 "precinct": "204 - Jamestown D",
 "active": 3950,
@@ -1254,8 +1254,8 @@
 "total": 4039
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0301",
 "precinct": "301 - Powhatan A",
 "active": 4226,
@@ -1263,8 +1263,8 @@
 "total": 4379
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0302",
 "precinct": "302 - Powhatan B",
 "active": 1492,
@@ -1272,8 +1272,8 @@
 "total": 1524
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0303",
 "precinct": "303 - Powhatan C",
 "active": 3218,
@@ -1281,8 +1281,8 @@
 "total": 3319
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0304",
 "precinct": "304 - Powhatan D",
 "active": 3910,
@@ -1290,8 +1290,8 @@
 "total": 4108
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0401",
 "precinct": "401 - Stonehouse A",
 "active": 4564,
@@ -1299,8 +1299,8 @@
 "total": 4719
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0402",
 "precinct": "402 - Stonehouse B",
 "active": 5439,
@@ -1308,8 +1308,8 @@
 "total": 5589
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0403",
 "precinct": "403 - Stonehouse C",
 "active": 4537,
@@ -1317,8 +1317,8 @@
 "total": 4634
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0501",
 "precinct": "501 - Roberts A",
 "active": 2101,
@@ -1326,8 +1326,8 @@
 "total": 2198
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0502",
 "precinct": "502 - Roberts B",
 "active": 4836,
@@ -1335,8 +1335,8 @@
 "total": 4998
 },
 {
-"locality_code": "Locality: 095 JAMES CITY COUNTY",
-"locality": "Locality: 095 James City County",
+"locality_code": "095",
+"locality": "James City County",
 "precinct_code": "0503",
 "precinct": "503 - Roberts C",
 "active": 4696,
@@ -1344,8 +1344,8 @@
 "total": 4860
 },
 {
-"locality_code": "Locality: 097 KING & QUEEN COUNTY",
-"locality": "Locality: 097 King & Queen County",
+"locality_code": "097",
+"locality": "King & Queen County",
 "precinct_code": "0101",
 "precinct": "101 - Owenton",
 "active": 1170,
@@ -1353,8 +1353,8 @@
 "total": 1204
 },
 {
-"locality_code": "Locality: 097 KING & QUEEN COUNTY",
-"locality": "Locality: 097 King & Queen County",
+"locality_code": "097",
+"locality": "King & Queen County",
 "precinct_code": "0201",
 "precinct": "201 - Clarks",
 "active": 1015,
@@ -1362,8 +1362,8 @@
 "total": 1039
 },
 {
-"locality_code": "Locality: 097 KING & QUEEN COUNTY",
-"locality": "Locality: 097 King & Queen County",
+"locality_code": "097",
+"locality": "King & Queen County",
 "precinct_code": "0301",
 "precinct": "301 - Shacklefords",
 "active": 1092,
@@ -1371,8 +1371,8 @@
 "total": 1130
 },
 {
-"locality_code": "Locality: 097 KING & QUEEN COUNTY",
-"locality": "Locality: 097 King & Queen County",
+"locality_code": "097",
+"locality": "King & Queen County",
 "precinct_code": "0401",
 "precinct": "401 - Courthouse",
 "active": 1108,
@@ -1380,8 +1380,8 @@
 "total": 1128
 },
 {
-"locality_code": "Locality: 097 KING & QUEEN COUNTY",
-"locality": "Locality: 097 King & Queen County",
+"locality_code": "097",
+"locality": "King & Queen County",
 "precinct_code": "0501",
 "precinct": "501 - Oldmill",
 "active": 1043,
@@ -1389,8 +1389,8 @@
 "total": 1093
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0101",
 "precinct": "101 - West Point",
 "active": 2527,
@@ -1398,8 +1398,8 @@
 "total": 2592
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0201",
 "precinct": "201 - Sweet Hall",
 "active": 1041,
@@ -1407,8 +1407,8 @@
 "total": 1055
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0202",
 "precinct": "202 - Courthouse",
 "active": 2130,
@@ -1416,8 +1416,8 @@
 "total": 2183
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0301",
 "precinct": "301 - Aylett",
 "active": 3002,
@@ -1425,8 +1425,8 @@
 "total": 3063
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0401",
 "precinct": "401 - Manquin",
 "active": 3087,
@@ -1434,8 +1434,8 @@
 "total": 3138
 },
 {
-"locality_code": "Locality: 101 KING WILLIAM COUNTY",
-"locality": "Locality: 101 King William County",
+"locality_code": "101",
+"locality": "King William County",
 "precinct_code": "0501",
 "precinct": "501 - Mangohick",
 "active": 3055,
@@ -1443,8 +1443,8 @@
 "total": 3106
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0101",
 "precinct": "101 - Precinct 1-1",
 "active": 1845,
@@ -1452,8 +1452,8 @@
 "total": 1892
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0201",
 "precinct": "201 - Precinct 2-1",
 "active": 1682,
@@ -1461,8 +1461,8 @@
 "total": 1747
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0301",
 "precinct": "301 - Precinct 3-1",
 "active": 1419,
@@ -1470,8 +1470,8 @@
 "total": 1466
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0302",
 "precinct": "302 - Precinct 3-2",
 "active": 629,
@@ -1479,8 +1479,8 @@
 "total": 652
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0401",
 "precinct": "401 - Precinct 4-1",
 "active": 1801,
@@ -1488,8 +1488,8 @@
 "total": 1878
 },
 {
-"locality_code": "Locality: 103 LANCASTER COUNTY",
-"locality": "Locality: 103 Lancaster County",
+"locality_code": "103",
+"locality": "Lancaster County",
 "precinct_code": "0501",
 "precinct": "501 - Precinct 5-1",
 "active": 1900,
@@ -1497,8 +1497,8 @@
 "total": 1960
 },
 {
-"locality_code": "Locality: 115 MATHEWS COUNTY",
-"locality": "Locality: 115 Mathews County",
+"locality_code": "115",
+"locality": "Mathews County",
 "precinct_code": "0001",
 "precinct": "001 - Chesapeake",
 "active": 1639,
@@ -1506,8 +1506,8 @@
 "total": 1679
 },
 {
-"locality_code": "Locality: 115 MATHEWS COUNTY",
-"locality": "Locality: 115 Mathews County",
+"locality_code": "115",
+"locality": "Mathews County",
 "precinct_code": "0002",
 "precinct": "002 - Westville",
 "active": 2621,
@@ -1515,8 +1515,8 @@
 "total": 2680
 },
 {
-"locality_code": "Locality: 115 MATHEWS COUNTY",
-"locality": "Locality: 115 Mathews County",
+"locality_code": "115",
+"locality": "Mathews County",
 "precinct_code": "0003",
 "precinct": "003 - Piankatank",
 "active": 3097,
@@ -1524,8 +1524,8 @@
 "total": 3166
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0101",
 "precinct": "101 - Saluda",
 "active": 655,
@@ -1533,8 +1533,8 @@
 "total": 699
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0102",
 "precinct": "102 - Urbanna",
 "active": 980,
@@ -1542,8 +1542,8 @@
 "total": 1007
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0201",
 "precinct": "201 - New Market",
 "active": 1822,
@@ -1551,8 +1551,8 @@
 "total": 1886
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0302",
 "precinct": "302 - Church View",
 "active": 1635,
@@ -1560,8 +1560,8 @@
 "total": 1712
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0401",
 "precinct": "401- Harmony Village",
 "active": 1677,
@@ -1569,8 +1569,8 @@
 "total": 1761
 },
 {
-"locality_code": "Locality: 119 MIDDLESEX COUNTY",
-"locality": "Locality: 119 Middlesex County",
+"locality_code": "119",
+"locality": "Middlesex County",
 "precinct_code": "0501",
 "precinct": "501 - Wilton",
 "active": 1894,
@@ -1578,8 +1578,8 @@
 "total": 1942
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0102",
 "precinct": "102 - Tunstall",
 "active": 1494,
@@ -1587,8 +1587,8 @@
 "total": 1526
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0103",
 "precinct": "103 - Southern Branch",
 "active": 2067,
@@ -1596,8 +1596,8 @@
 "total": 2114
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0201",
 "precinct": "201 - Quinton",
 "active": 2430,
@@ -1605,8 +1605,8 @@
 "total": 2492
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0202",
 "precinct": "202 - Kentwood",
 "active": 1399,
@@ -1614,8 +1614,8 @@
 "total": 1418
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0301",
 "precinct": "301 - Watkins",
 "active": 3674,
@@ -1623,8 +1623,8 @@
 "total": 3741
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0302",
 "precinct": "302 - Cumberland",
 "active": 1695,
@@ -1632,8 +1632,8 @@
 "total": 1734
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0401",
 "precinct": "401 - Providence Forge",
 "active": 3326,
@@ -1641,8 +1641,8 @@
 "total": 3397
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0403",
 "precinct": "403 - Mountcastle",
 "active": 1158,
@@ -1650,8 +1650,8 @@
 "total": 1176
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0501",
 "precinct": "501 - Eltham",
 "active": 1617,
@@ -1659,8 +1659,8 @@
 "total": 1665
 },
 {
-"locality_code": "Locality: 127 NEW KENT COUNTY",
-"locality": "Locality: 127 New Kent County",
+"locality_code": "127",
+"locality": "New Kent County",
 "precinct_code": "0502",
 "precinct": "502 - Chickahominy River",
 "active": 2191,
@@ -1668,8 +1668,8 @@
 "total": 2228
 },
 {
-"locality_code": "Locality: 133 NORTHUMBERLAND COUNTY",
-"locality": "Locality: 133 Northumberland County",
+"locality_code": "133",
+"locality": "Northumberland County",
 "precinct_code": "0101",
 "precinct": "101 - 1A",
 "active": 1850,
@@ -1677,8 +1677,8 @@
 "total": 1913
 },
 {
-"locality_code": "Locality: 133 NORTHUMBERLAND COUNTY",
-"locality": "Locality: 133 Northumberland County",
+"locality_code": "133",
+"locality": "Northumberland County",
 "precinct_code": "0201",
 "precinct": "201 - 2A",
 "active": 1997,
@@ -1686,8 +1686,8 @@
 "total": 2068
 },
 {
-"locality_code": "Locality: 133 NORTHUMBERLAND COUNTY",
-"locality": "Locality: 133 Northumberland County",
+"locality_code": "133",
+"locality": "Northumberland County",
 "precinct_code": "0301",
 "precinct": "301 - 3A",
 "active": 1920,
@@ -1695,8 +1695,8 @@
 "total": 2000
 },
 {
-"locality_code": "Locality: 133 NORTHUMBERLAND COUNTY",
-"locality": "Locality: 133 Northumberland County",
+"locality_code": "133",
+"locality": "Northumberland County",
 "precinct_code": "0401",
 "precinct": "401 - 4A",
 "active": 2225,
@@ -1704,8 +1704,8 @@
 "total": 2320
 },
 {
-"locality_code": "Locality: 133 NORTHUMBERLAND COUNTY",
-"locality": "Locality: 133 Northumberland County",
+"locality_code": "133",
+"locality": "Northumberland County",
 "precinct_code": "0501",
 "precinct": "501 - 5A",
 "active": 2398,
@@ -1713,8 +1713,8 @@
 "total": 2484
 },
 {
-"locality_code": "Locality: 159 RICHMOND COUNTY",
-"locality": "Locality: 159 Richmond County",
+"locality_code": "159",
+"locality": "Richmond County",
 "precinct_code": "0101",
 "precinct": "101 - Precinct 1-1",
 "active": 1216,
@@ -1722,8 +1722,8 @@
 "total": 1255
 },
 {
-"locality_code": "Locality: 159 RICHMOND COUNTY",
-"locality": "Locality: 159 Richmond County",
+"locality_code": "159",
+"locality": "Richmond County",
 "precinct_code": "0201",
 "precinct": "201 - Precinct 2-1",
 "active": 957,
@@ -1731,8 +1731,8 @@
 "total": 982
 },
 {
-"locality_code": "Locality: 159 RICHMOND COUNTY",
-"locality": "Locality: 159 Richmond County",
+"locality_code": "159",
+"locality": "Richmond County",
 "precinct_code": "0301",
 "precinct": "301 - Precinct 3-1",
 "active": 1162,
@@ -1740,8 +1740,8 @@
 "total": 1182
 },
 {
-"locality_code": "Locality: 159 RICHMOND COUNTY",
-"locality": "Locality: 159 Richmond County",
+"locality_code": "159",
+"locality": "Richmond County",
 "precinct_code": "0401",
 "precinct": "401 - Precinct 4-1",
 "active": 1211,
@@ -1749,8 +1749,8 @@
 "total": 1238
 },
 {
-"locality_code": "Locality: 159 RICHMOND COUNTY",
-"locality": "Locality: 159 Richmond County",
+"locality_code": "159",
+"locality": "Richmond County",
 "precinct_code": "0501",
 "precinct": "501 - Precinct 5-1",
 "active": 1133,
@@ -1758,8 +1758,8 @@
 "total": 1159
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0101",
 "precinct": "101 - Precinct 1-1",
 "active": 1663,
@@ -1767,8 +1767,8 @@
 "total": 1703
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0102",
 "precinct": "102 - Precinct 1-2",
 "active": 1069,
@@ -1776,8 +1776,8 @@
 "total": 1087
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0201",
 "precinct": "201 - Precinct 2-1",
 "active": 2004,
@@ -1785,8 +1785,8 @@
 "total": 2052
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0202",
 "precinct": "202 - Precinct 2-2",
 "active": 1103,
@@ -1794,8 +1794,8 @@
 "total": 1130
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0301",
 "precinct": "301 - Precinct 3-1",
 "active": 1348,
@@ -1803,8 +1803,8 @@
 "total": 1395
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0302",
 "precinct": "302 - Precinct 3-2",
 "active": 1628,
@@ -1812,8 +1812,8 @@
 "total": 1674
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0401",
 "precinct": "401 - Precinct 4-1",
 "active": 3183,
@@ -1821,8 +1821,8 @@
 "total": 3277
 },
 {
-"locality_code": "Locality: 193 WESTMORELAND COUNTY",
-"locality": "Locality: 193 Westmoreland County",
+"locality_code": "193",
+"locality": "Westmoreland County",
 "precinct_code": "0501",
 "precinct": "501 - Precinct 5-1",
 "active": 2921,
@@ -1830,8 +1830,8 @@
 "total": 3042
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0101",
 "precinct": "101 - Queens Lake",
 "active": 2598,
@@ -1839,8 +1839,8 @@
 "total": 2710
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0102",
 "precinct": "102 - Waller Mill",
 "active": 5008,
@@ -1848,8 +1848,8 @@
 "total": 5299
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0103",
 "precinct": "103 - Magruder",
 "active": 5238,
@@ -1857,8 +1857,8 @@
 "total": 5479
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0201",
 "precinct": "201 - Coventry",
 "active": 4837,
@@ -1866,8 +1866,8 @@
 "total": 5104
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0202",
 "precinct": "202 - Kiln Creek",
 "active": 3641,
@@ -1875,8 +1875,8 @@
 "total": 3821
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0301",
 "precinct": "301 - Seaford",
 "active": 4141,
@@ -1884,8 +1884,8 @@
 "total": 4245
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0302",
 "precinct": "302 - Yorktown",
 "active": 2235,
@@ -1893,8 +1893,8 @@
 "total": 2298
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0303",
 "precinct": "303 - Edgehill",
 "active": 3660,
@@ -1902,8 +1902,8 @@
 "total": 3827
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0401",
 "precinct": "401 - Harwoods Mill",
 "active": 3963,
@@ -1911,8 +1911,8 @@
 "total": 4053
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0402",
 "precinct": "402 - Dare",
 "active": 4231,
@@ -1920,8 +1920,8 @@
 "total": 4395
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0403",
 "precinct": "403 - Grafton",
 "active": 2952,
@@ -1929,8 +1929,8 @@
 "total": 3073
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0501",
 "precinct": "501 - Tabb",
 "active": 4231,
@@ -1938,8 +1938,8 @@
 "total": 4374
 },
 {
-"locality_code": "Locality: 199 YORK COUNTY",
-"locality": "Locality: 199 York County",
+"locality_code": "199",
+"locality": "York County",
 "precinct_code": "0502",
 "precinct": "502 - Bethel",
 "active": 4717,
@@ -1947,8 +1947,8 @@
 "total": 4987
 },
 {
-"locality_code": "Locality: 735 POQUOSON CITY",
-"locality": "Locality: 735 Poquoson City",
+"locality_code": "735",
+"locality": "Poquoson City",
 "precinct_code": "0001",
 "precinct": "001 - Central",
 "active": 3509,
@@ -1956,8 +1956,8 @@
 "total": 3633
 },
 {
-"locality_code": "Locality: 735 POQUOSON CITY",
-"locality": "Locality: 735 Poquoson City",
+"locality_code": "735",
+"locality": "Poquoson City",
 "precinct_code": "0002",
 "precinct": "002 - Eastern",
 "active": 3263,
@@ -1965,8 +1965,8 @@
 "total": 3368
 },
 {
-"locality_code": "Locality: 735 POQUOSON CITY",
-"locality": "Locality: 735 Poquoson City",
+"locality_code": "735",
+"locality": "Poquoson City",
 "precinct_code": "0003",
 "precinct": "003 - Western",
 "active": 3205,
@@ -1974,8 +1974,8 @@
 "total": 3292
 },
 {
-"locality_code": "Locality: 830 WILLIAMSBURG CITY",
-"locality": "Locality: 830 Williamsburg City",
+"locality_code": "830",
+"locality": "Williamsburg City",
 "precinct_code": "0001",
 "precinct": "001 - Stryker",
 "active": 5240,
@@ -1983,8 +1983,8 @@
 "total": 5770
 },
 {
-"locality_code": "Locality: 830 WILLIAMSBURG CITY",
-"locality": "Locality: 830 Williamsburg City",
+"locality_code": "830",
+"locality": "Williamsburg City",
 "precinct_code": "0002",
 "precinct": "002 - Matoaka",
 "active": 5566,

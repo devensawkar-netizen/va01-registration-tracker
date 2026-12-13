@@ -3,130 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VA-01 Voter Registration Growth</title>
+<title>VA-01 Voter Registration Trends</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
-  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e4e0; --accent:#2f5d8a; --up:#2e7d4f; --down:#b0413e; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; --accent:#7aa7d6; --up:#6cc08f; --down:#e07b78; } }
+  :root { --bg:#f6f6f3; --card:#fff; --ink:#1c1c1a; --muted:#6a6a64; --line:#e3e3de; --accent:#2f5d8a; --accent2:#9fb9d6; --up:#2e7d4f; --down:#b0413e; --warn:#b7791f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141413; --card:#1e1e1c; --ink:#ececea; --muted:#9a9a94; --line:#33332f; --accent:#7aa7d6; --accent2:#3e5a78; --up:#6cc08f; --down:#e07b78; --warn:#e0a650; } }
   * { box-sizing:border-box; }
   body { margin:0; font:15px/1.45 -apple-system, system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
-  main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
-  h1 { font-size:24px; margin:0 0 4px; } h2 { font-size:17px; margin:0 0 12px; }
-  .sub { color:var(--muted); margin:0 0 20px; }
+  main { max-width:1120px; margin:0 auto; padding:24px 16px 60px; }
+  h1 { font-size:25px; margin:0 0 4px; letter-spacing:-.01em; } h2 { font-size:17px; margin:0 0 4px; } h3 { font-size:15px; margin:0 0 8px; }
+  .sub, .note { color:var(--muted); } .sub { margin:0 0 18px; } .note { font-size:13px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
-  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:16px; }
-  .kpi .label { color:var(--muted); font-size:13px; } .kpi .val { font-size:24px; font-weight:600; font-variant-numeric:tabular-nums; }
-  .controls { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:12px; }
-  button.tog { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:5px 10px; border-radius:6px; cursor:pointer; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:16px; }
+  .kpi { margin:0; } .kpi .label { color:var(--muted); font-size:13px; } .kpi .val { font-size:24px; font-weight:600; font-variant-numeric:tabular-nums; } .kpi .hint { font-size:12px; color:var(--muted); }
+  .insights { margin:8px 0 0; padding-left:18px; } .insights li { margin:4px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; } @media (max-width:800px) { .grid2 { grid-template-columns:1fr; } }
+  .controls { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:10px 0 12px; }
+  button.tog { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:5px 10px; border-radius:6px; cursor:pointer; font-size:13px; }
   button.tog.on { background:var(--accent); color:#fff; border-color:var(--accent); }
-  input[type=search] { padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); min-width:200px; }
+  select, input[type=search] { padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); font-size:13px; }
+  input[type=search] { min-width:190px; }
   .tablewrap { overflow-x:auto; }
-  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:14px; }
   th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
-  th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align:left; }
-  th { color:var(--muted); font-weight:500; font-size:13px; cursor:pointer; user-select:none; }
+  th.l, td.l { text-align:left; }
+  th { color:var(--muted); font-weight:500; font-size:12.5px; cursor:pointer; user-select:none; }
+  tbody tr { cursor:pointer; } tbody tr:hover { background:color-mix(in srgb, var(--accent) 7%, transparent); }
+  tr.sel { background:color-mix(in srgb, var(--accent) 14%, transparent) !important; }
   .up { color:var(--up); } .down { color:var(--down); }
-  .flag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:10px; background:var(--up); color:#fff; margin-left:6px; }
-  .note { color:var(--muted); font-size:13px; }
-  canvas { max-height:280px; }
+  .tag { display:inline-block; font-size:10.5px; padding:1px 6px; border-radius:10px; color:#fff; margin-left:5px; vertical-align:1px; }
+  .tag.growth { background:var(--up); } .tag.accelerating { background:var(--warn); } .tag.declining { background:var(--down); }
+  .bar { height:8px; background:var(--accent); border-radius:2px; display:inline-block; vertical-align:middle; }
+  .chartbox { position:relative; height:260px; } .chartbox.small { height:200px; }
+  #detail { display:none; } #detail.show { display:block; }
+  .dstats { display:flex; gap:18px; flex-wrap:wrap; margin:6px 0 10px; font-variant-numeric:tabular-nums; } .dstats div span { display:block; font-size:12px; color:var(--muted); }
+  ol.lead { margin:0; padding-left:22px; } ol.lead li { margin:5px 0; cursor:pointer; } ol.lead .nums { float:right; font-variant-numeric:tabular-nums; }
 </style>
 </head>
 <body>
 <main>
-  <h1>VA-01 Voter Registration Growth</h1>
+  <h1>VA-01 Voter Registration Trends</h1>
   <p class="sub" id="asof">Loading…</p>
 
   <div class="kpis" id="kpis"></div>
 
   <div class="card">
-    <h2>District registered voters</h2>
-    <canvas id="trend"></canvas>
+    <h2>Key takeaways</h2>
+    <ul class="insights" id="insights"></ul>
   </div>
 
   <div class="card">
+    <h2>District trend</h2>
+    <p class="note" style="margin:0 0 8px">Total registered voters (line) and net change each month (bars)</p>
+    <div class="chartbox"><canvas id="trend"></canvas></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Top precincts by net gain</h2>
+      <p class="note" id="leadnote" style="margin:0 0 8px"></p>
+      <ol class="lead" id="leadAbs"></ol>
+    </div>
+    <div class="card">
+      <h2>Top precincts by growth rate</h2>
+      <p class="note" style="margin:0 0 8px">Precincts with at least 500 voters at the start of the window</p>
+      <ol class="lead" id="leadPct"></ol>
+    </div>
+  </div>
+
+  <div class="card" id="detail">
+    <h2 id="dname"></h2>
+    <div class="dstats" id="dstats"></div>
+    <div class="chartbox small"><canvas id="dchart"></canvas></div>
+  </div>
+
+  <div class="card">
+    <h2>All 221 precincts</h2>
+    <p class="note" style="margin:0">Click a row to see that precinct's monthly trend.</p>
     <div class="controls">
-      <h2 style="margin:0 12px 0 0">Growth regions</h2>
-      <button class="tog on" data-metric="total">All voters</button>
-      <button class="tog" data-metric="active">Active only</button>
-      <span style="flex:1"></span>
-      <label class="note"><input type="checkbox" id="onlyGrowth" checked> Flagged only</label>
-      <input type="search" id="q" placeholder="Filter precinct or locality">
+      <button class="tog on" data-f="all">All</button>
+      <button class="tog" data-f="growth">Growth</button>
+      <button class="tog" data-f="accelerating">Accelerating</button>
+      <button class="tog" data-f="declining">Declining</button>
+      <select id="loc"><option value="">All localities</option></select>
+      <input type="search" id="q" placeholder="Search precinct">
     </div>
     <div class="tablewrap"><table id="ptable"></table></div>
-    <p class="note" id="flagnote"></p>
   </div>
 
   <div class="card">
-    <h2>By locality (VA-01 portion only)</h2>
+    <h2>By locality</h2>
+    <p class="note" style="margin:0 0 8px">Only the part of each locality inside VA-01. The share column is that locality's portion of the district's net growth.</p>
     <div class="tablewrap"><table id="ltable"></table></div>
   </div>
 
-  <p class="note">Source: Virginia Department of Elections, monthly “Registrant Counts By District Type – Congressional” reports (precinct-level, as of the 1st of each month). Updated automatically on the 15th. Counts are net registrations: new registrants and move-ins minus removals. Purge cycles and post-election processing of same-day registrations can cause one-month swings, so the 3- and 12-month columns are the better growth signal. Precinct renumbering after redistricting breaks a precinct’s history.</p>
+  <div class="card note">
+    <h3 style="color:var(--ink)">How to read this</h3>
+    <p><b>Source:</b> Virginia Department of Elections, monthly <i>Registrant Counts By District Type – Congressional</i> reports (VA-01 precincts, counts as of the 1st of each month). The site updates automatically on the 15th.</p>
+    <p><b>Growth uses total registered voters</b>, active plus inactive. Active-only counts drop whenever registrars move voters to inactive status during list maintenance, so they swing without any real change in population.</p>
+    <p><b>Tags.</b> <span class="tag growth">growth</span>: the precinct grew over the window at least twice the district's rate, and at least 2 points faster. <span class="tag accelerating">accelerating</span>: its last-3-month growth is at least double the district's over the same 3 months, and it's ahead of its own 12-month pace. <span class="tag declining">declining</span>: down 1.5% or more. Precincts that started with fewer than 500 voters are never tagged.</p>
+    <p><b>Caveats.</b> These are net counts: new registrants and people moving in, minus removals and deaths. Registrations usually rise before elections, and in Williamsburg's precincts, which include William & Mary, they jump every fall when students register. Look at the 12-month change before trusting a single month. A precinct that's renumbered or redrawn starts a new history.</p>
+  </div>
 </main>
 <script>
-let D, metric = "total", sortKey = "m12pct", sortDir = -1;
+let D, filt = "all", sortKey = "m12abs", sortDir = -1, main, dchart, selKey;
+const $ = id => document.getElementById(id);
 const fmt = n => n == null ? "–" : n.toLocaleString();
-const sgn = c => c == null ? "–" : `<span class="${c.abs > 0 ? "up" : c.abs < 0 ? "down" : ""}">${c.abs > 0 ? "+" : ""}${c.abs.toLocaleString()}${c.pct == null ? "" : ` (${c.pct > 0 ? "+" : ""}${c.pct.toFixed(1)}%)`}</span>`;
-const nice = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-const lbl = () => D.lookback_months === 12 ? "12-mo" : `${D.lookback_months}-mo`;
+const pct = (p, d = 1) => p == null ? "–" : `${p > 0 ? "+" : ""}${p.toFixed(d)}%`;
+const cls = v => v > 0 ? "up" : v < 0 ? "down" : "";
+const chgHtml = c => c == null ? "–" : `<span class="${cls(c.abs)}">${c.abs > 0 ? "+" : ""}${c.abs.toLocaleString()}</span>`;
+const nice = (d, o = { month: "short", year: "numeric" }) => new Date(d + "T12:00:00").toLocaleDateString("en-US", o);
+const W = () => `${D.lookback_months}-mo`;
+const tags = p => p.tags.map(t => `<span class="tag ${t}">${t}</span>`).join("");
+const pname = p => `${p.precinct} <span class="note">#${p.code}</span>`;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
-fetch("data.json").then(r => r.json()).then(d => { D = d; render(); });
+fetch("data.json").then(r => r.json()).then(d => { D = d; init(); });
 
-function render() {
-  const last = D.dates[D.dates.length - 1], s = D.summary[metric];
-  document.getElementById("asof").textContent = `Voters registered as of ${nice(last)} · ${D.dates.length} monthly snapshots since ${nice(D.dates[0])}`;
-  const flagged = D.precincts.filter(p => p.growth).length;
-  document.getElementById("kpis").innerHTML = [
-    ["Registered voters", fmt(s.latest)], ["1-month change", sgn(s.m1)],
-    [`${lbl()} change`, sgn(s.m12)], ["Growth precincts", `${flagged} of ${D.precincts.length}`]
-  ].map(([l, v]) => `<div class="card kpi" style="margin:0"><div class="label">${l}</div><div class="val">${v}</div></div>`).join("");
-  drawTrend(); drawPrecincts(); drawLocalities();
-  document.getElementById("flagnote").textContent = `Flagged = ${lbl()} growth in all registered voters at least double the district rate (and at least 2 points above it), in precincts that started with ${500}+ voters.`;
+function init() {
+  const last = D.dates.at(-1), s = D.summary.total;
+  $("asof").textContent = `Registered voters as of ${nice(last, { month: "long", day: "numeric", year: "numeric" })} · ${D.precincts.length} precincts in ${D.localities.length} localities · monthly since ${nice(D.dates[0])}`;
+  const nGrowth = D.precincts.filter(p => p.tags.includes("growth")).length;
+  $("kpis").innerHTML = [
+    ["Registered voters", fmt(s.latest), `${pct(s.m1.pct, 2)} last month`],
+    [`${W()} net change`, `<span class="${cls(s.m12.abs)}">${s.m12.abs > 0 ? "+" : ""}${fmt(s.m12.abs)}</span>`, `${pct(s.m12.pct, 2)} district-wide`],
+    ["Growth precincts", `${nGrowth}`, `growing at least twice the district rate`],
+    ["Growth concentration", `${D.concentration.pct}%`, `of net gains come from the top ${D.concentration.top_n} precincts`],
+  ].map(([l, v, h]) => `<div class="card kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="hint">${h}</div></div>`).join("");
+  insights(); trend(); leaders();
+  const sel = $("loc"); D.localities.forEach(l => sel.add(new Option(l.locality, l.locality)));
+  table(); locTable();
 }
 
-let chart;
-function drawTrend() {
-  const css = getComputedStyle(document.documentElement);
-  const data = metric === "total" ? D.district_series : D.district_active_series;
-  if (!window.Chart) { document.getElementById("trend").replaceWith(Object.assign(document.createElement("p"), { className: "note", textContent: "Chart unavailable." })); return; }
-  chart && chart.destroy();
-  chart = new Chart(document.getElementById("trend"), {
-    type: "line",
-    data: { labels: D.dates.map(nice), datasets: [{ data, borderColor: css.getPropertyValue("--accent"), pointRadius: 2, tension: .25 }] },
-    options: { plugins: { legend: { display: false } }, scales: { y: { ticks: { callback: v => v.toLocaleString() } } } }
+function insights() {
+  const s = D.summary.total, P = D.precincts.filter(p => p.total.m12);
+  const L = [...D.localities].sort((a, b) => (b.total.m12?.abs ?? 0) - (a.total.m12?.abs ?? 0));
+  const fastestLoc = [...D.localities].filter(l => l.total.latest > 5000).sort((a, b) => (b.total.m12?.pct ?? -99) - (a.total.m12?.pct ?? -99))[0];
+  const growing = P.filter(p => p.total.m12.abs > 0).length;
+  const acc = D.precincts.filter(p => p.tags.includes("accelerating")).sort((a, b) => b.total.m3.abs - a.total.m3.abs);
+  const top = [...P].sort((a, b) => b.total.m12.abs - a.total.m12.abs)[0];
+  const items = [
+    `VA-01 gained <b>${fmt(s.m12.abs)}</b> net registered voters over the last ${D.lookback_months} months (${pct(s.m12.pct, 2)}). The last 3 months added ${fmt(s.m3.abs)}.`,
+    `<b>${L[0].locality}</b> (${L[0].share}%) and <b>${L[1].locality}</b> (${L[1].share}%) account for ${(L[0].share + L[1].share).toFixed(0)}% of the district's net growth.`,
+    `Growth is concentrated: the top ${D.concentration.top_n} precincts account for <b>${D.concentration.pct}%</b> of all net gains. ${growing} of ${P.length} precincts grew.`,
+    `The biggest single gain was <b>${top.precinct}</b> (${top.locality}), up ${fmt(top.total.m12.abs)} voters (${pct(top.total.m12.pct)}).`,
+    `${fastestLoc.locality} is growing fastest by rate, at ${pct(fastestLoc.total.m12.pct)}${fastestLoc.locality === "Williamsburg City" ? ". This is mostly William & Mary students registering at the start of the school year, not permanent population growth" : ""}.`,
+  ];
+  if (acc.length) items.push(`Speeding up recently: ${acc.slice(0, 4).map(p => `<b>${p.precinct}</b> (${p.locality.replace(/ (County|City)$/, "")})`).join(", ")}${acc.length > 4 ? ` and ${acc.length - 4} more` : ""}.`);
+  $("insights").innerHTML = items.map(i => `<li>${i}</li>`).join("");
+}
+
+function trend() {
+  if (!window.Chart) return;
+  const deltas = D.district_series.map((v, i) => i && v != null && D.district_series[i - 1] != null ? v - D.district_series[i - 1] : null);
+  main = new Chart($("trend"), {
+    data: { labels: D.dates.map(d => nice(d)), datasets: [
+      { type: "line", label: "Registered voters", data: D.district_series, borderColor: css("--accent"), pointRadius: 2, tension: .25, yAxisID: "y" },
+      { type: "bar", label: "Monthly net change", data: deltas, backgroundColor: deltas.map(v => v < 0 ? css("--down") : css("--accent2")), yAxisID: "y2" } ] },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      plugins: { legend: { labels: { boxWidth: 12, color: css("--muted") } } },
+      scales: { y: { position: "left", ticks: { callback: v => (v / 1000).toFixed(0) + "k", color: css("--muted") }, grid: { color: css("--line") } },
+                y2: { position: "right", grid: { display: false }, ticks: { color: css("--muted") } },
+                x: { ticks: { color: css("--muted"), maxRotation: 0, autoSkipPadding: 12 }, grid: { display: false } } } }
   });
 }
 
-function rowsFor(list, isPrecinct) {
-  return list.map(p => { const s = p[metric]; return { p, latest: s.latest, m1: s.m1, m3: s.m3, m12: s.m12,
-    m12pct: s.m12 ? s.m12.pct ?? -1e9 : -1e9, m12abs: s.m12 ? s.m12.abs : -1e9, m3abs: s.m3 ? s.m3.abs : -1e9, m1abs: s.m1 ? s.m1.abs : -1e9,
-    name: isPrecinct ? p.precinct : p.locality, loc: p.locality }; });
+function leaders() {
+  const P = D.precincts.filter(p => p.total.m12);
+  $("leadnote").textContent = `Net change in registered voters over ${D.lookback_months} months, and each precinct's share of the district's growth`;
+  const li = (p, right) => `<li data-k="${p.key}">${p.precinct} <span class="note">${p.locality.replace(/ (County|City)$/, "")}</span>${tags(p)}<span class="nums">${right}</span></li>`;
+  $("leadAbs").innerHTML = [...P].sort((a, b) => b.total.m12.abs - a.total.m12.abs).slice(0, 12)
+    .map(p => li(p, `<span class="up">+${fmt(p.total.m12.abs)}</span> <span class="note">${p.share}%</span>`)).join("");
+  const minBase = D.thresholds.min_base;
+  $("leadPct").innerHTML = P.filter(p => (p.series[p.series.length - 1 - D.lookback_months] ?? 0) >= minBase).sort((a, b) => b.total.m12.pct - a.total.m12.pct).slice(0, 12)
+    .map(p => li(p, `<span class="up">${pct(p.total.m12.pct)}</span> <span class="note">${fmt(p.total.latest)}</span>`)).join("");
+  document.querySelectorAll("ol.lead li").forEach(el => el.onclick = () => show(el.dataset.k, true));
 }
-function sorter(a, b) { const x = a[sortKey], y = b[sortKey]; return (typeof x === "string" ? x.localeCompare(y) : x - y) * sortDir; }
-function head(cols) { return `<tr>${cols.map(([k, t]) => `<th data-k="${k}">${t}${sortKey === k ? (sortDir < 0 ? " ▾" : " ▴") : ""}</th>`).join("")}</tr>`; }
 
-function drawPrecincts() {
-  const q = document.getElementById("q").value.toLowerCase(), only = document.getElementById("onlyGrowth").checked;
-  let rows = rowsFor(D.precincts, true).filter(r => (!only || r.p.growth) && (r.name + " " + r.loc).toLowerCase().includes(q)).sort(sorter);
-  const t = document.getElementById("ptable");
-  t.innerHTML = head([["name", "Precinct"], ["loc", "Locality"], ["latest", "Voters"], ["m1abs", "1-mo"], ["m3abs", "3-mo"], ["m12pct", lbl()]]) +
-    rows.slice(0, 300).map(r => `<tr><td>${r.p.precinct}${r.p.growth ? '<span class="flag">growth</span>' : ""}</td><td>${r.loc}</td><td>${fmt(r.latest)}</td><td>${sgn(r.m1)}</td><td>${sgn(r.m3)}</td><td>${sgn(r.m12)}</td></tr>`).join("") +
-    (rows.length ? "" : `<tr><td colspan="6" class="note">No precincts match.</td></tr>`);
-  bindSort(t, drawPrecincts);
+function show(key, scroll) {
+  const p = D.precincts.find(x => x.key === key); if (!p) return;
+  selKey = key; $("detail").classList.add("show");
+  $("dname").innerHTML = `${p.precinct} <span class="note">#${p.code} · ${p.locality}</span>${tags(p)}`;
+  const t = p.total;
+  $("dstats").innerHTML = [["Registered", fmt(t.latest)], ["Active", fmt(p.active.latest)], ["1-mo", chgHtml(t.m1)], ["3-mo", chgHtml(t.m3)],
+    [W(), `${chgHtml(t.m12)} <span class="${cls(t.m12?.abs)}">(${pct(t.m12?.pct)})</span>`], ["Share of district growth", p.share == null ? "–" : p.share + "%"]]
+    .map(([l, v]) => `<div><span>${l}</span>${v}</div>`).join("");
+  if (window.Chart) {
+    dchart && dchart.destroy();
+    dchart = new Chart($("dchart"), { type: "line", data: { labels: D.dates.map(d => nice(d)), datasets: [{ data: p.series, borderColor: css("--accent"), pointRadius: 2, tension: .2, spanGaps: true }] },
+      options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: css("--muted"), maxRotation: 0, autoSkipPadding: 12 }, grid: { display: false } }, y: { ticks: { color: css("--muted") }, grid: { color: css("--line") } } } } });
+  }
+  document.querySelectorAll("#ptable tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.k === key));
+  if (scroll) $("detail").scrollIntoView({ behavior: "smooth", block: "center" });
 }
-function drawLocalities() {
-  const rows = rowsFor(D.localities, false).sort(sorter), t = document.getElementById("ltable");
-  t.innerHTML = head([["name", "Locality"], ["loc", ""], ["latest", "Voters"], ["m1abs", "1-mo"], ["m3abs", "3-mo"], ["m12pct", lbl()]]) +
-    rows.map(r => `<tr><td>${r.name}</td><td class="note">${r.p.precincts} precincts</td><td>${fmt(r.latest)}</td><td>${sgn(r.m1)}</td><td>${sgn(r.m3)}</td><td>${sgn(r.m12)}</td></tr>`).join("");
-  bindSort(t, drawLocalities);
+
+const val = (p, k) => ({ name: p.precinct ?? p.locality, loc: p.locality, latest: p.total.latest, m1abs: p.total.m1?.abs ?? -1e9, m3abs: p.total.m3?.abs ?? -1e9,
+  m12abs: p.total.m12?.abs ?? -1e9, m12pct: p.total.m12?.pct ?? -1e9, share: p.share ?? -1e9, n: p.precincts ?? 0, g: p.growth_precincts ?? 0 })[k];
+const sortFn = (a, b) => { const x = val(a, sortKey), y = val(b, sortKey); return (typeof x === "string" ? x.localeCompare(y) : x - y) * sortDir; };
+const head = cols => `<thead><tr>${cols.map(([k, t, l]) => `<th data-k="${k}" class="${l ? "l" : ""}">${t}${sortKey === k ? (sortDir < 0 ? " ▾" : " ▴") : ""}</th>`).join("")}</tr></thead>`;
+
+function table() {
+  const q = $("q").value.toLowerCase(), loc = $("loc").value;
+  const rows = D.precincts.filter(p => (filt === "all" || p.tags.includes(filt)) && (!loc || p.locality === loc) && (p.precinct + " " + p.code).toLowerCase().includes(q)).sort(sortFn);
+  $("ptable").innerHTML = head([["name", "Precinct", 1], ["loc", "Locality", 1], ["latest", "Voters"], ["m1abs", "1-mo"], ["m3abs", "3-mo"], ["m12abs", W()], ["m12pct", `${W()} %`], ["share", "Share"]]) +
+    "<tbody>" + rows.map(p => `<tr data-k="${p.key}" class="${p.key === selKey ? "sel" : ""}"><td class="l">${pname(p)}${tags(p)}</td><td class="l">${p.locality}</td><td>${fmt(p.total.latest)}</td><td>${chgHtml(p.total.m1)}</td><td>${chgHtml(p.total.m3)}</td><td>${chgHtml(p.total.m12)}</td><td class="${cls(p.total.m12?.pct)}">${pct(p.total.m12?.pct)}</td><td>${p.share == null ? "–" : p.share + "%"}</td></tr>`).join("") +
+    (rows.length ? "" : `<tr><td colspan="8" class="note l">No precincts match.</td></tr>`) + "</tbody>";
+  $("ptable").querySelectorAll("tbody tr[data-k]").forEach(tr => tr.onclick = () => show(tr.dataset.k, true));
+  bind($("ptable"));
 }
-function bindSort(t, redraw) {
-  t.querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; drawPrecincts(); drawLocalities(); });
+
+function locTable() {
+  const rows = [...D.localities].sort(sortFn), maxShare = Math.max(...D.localities.map(l => l.share ?? 0));
+  $("ltable").innerHTML = head([["name", "Locality", 1], ["n", "Precincts"], ["latest", "Voters"], ["m3abs", "3-mo"], ["m12abs", W()], ["m12pct", `${W()} %`], ["share", "Share of growth", 1], ["g", "Growth pcts"]]) +
+    "<tbody>" + rows.map(l => `<tr data-loc="${l.locality}"><td class="l">${l.locality}</td><td>${l.precincts}</td><td>${fmt(l.total.latest)}</td><td>${chgHtml(l.total.m3)}</td><td>${chgHtml(l.total.m12)}</td><td class="${cls(l.total.m12?.pct)}">${pct(l.total.m12?.pct)}</td><td class="l"><span class="bar" style="width:${Math.max(2, (l.share ?? 0) / maxShare * 90)}px"></span> ${l.share ?? "–"}%</td><td>${l.g || l.growth_precincts || "–"}</td></tr>`).join("") + "</tbody>";
+  $("ltable").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => { $("loc").value = tr.dataset.loc; table(); $("ptable").scrollIntoView({ behavior: "smooth" }); });
+  bind($("ltable"));
 }
-document.querySelectorAll("button.tog").forEach(b => b.onclick = () => {
-  document.querySelectorAll("button.tog").forEach(x => x.classList.remove("on")); b.classList.add("on"); metric = b.dataset.metric; render(); });
-document.getElementById("q").oninput = drawPrecincts;
-document.getElementById("onlyGrowth").onchange = drawPrecincts;
+
+function bind(t) { t.querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === "name" || k === "loc" ? 1 : -1); sortKey = k; table(); locTable(); }); }
+document.querySelectorAll("button.tog").forEach(b => b.onclick = () => { document.querySelectorAll("button.tog").forEach(x => x.classList.remove("on")); b.classList.add("on"); filt = b.dataset.f; table(); });
+$("q").oninput = table; $("loc").onchange = table;
 </script>
 </body>
 </html>
