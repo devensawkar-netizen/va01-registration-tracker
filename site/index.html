@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VA-01 Voter Registration Trends</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
   :root { --bg:#f6f6f3; --card:#fff; --ink:#1c1c1a; --muted:#6a6a64; --line:#e3e3de; --accent:#2f5d8a; --accent2:#9fb9d6; --up:#2e7d4f; --down:#b0413e; --warn:#b7791f; }
   @media (prefers-color-scheme: dark) { :root { --bg:#141413; --card:#1e1e1c; --ink:#ececea; --muted:#9a9a94; --line:#33332f; --accent:#7aa7d6; --accent2:#3e5a78; --up:#6cc08f; --down:#e07b78; --warn:#e0a650; } }
@@ -38,6 +40,10 @@
   #detail { display:none; } #detail.show { display:block; }
   .dstats { display:flex; gap:18px; flex-wrap:wrap; margin:6px 0 10px; font-variant-numeric:tabular-nums; } .dstats div span { display:block; font-size:12px; color:var(--muted); }
   ol.lead { margin:0; padding-left:22px; } ol.lead li { margin:5px 0; cursor:pointer; } ol.lead .nums { float:right; font-variant-numeric:tabular-nums; }
+  #map { height:520px; border-radius:8px; border:1px solid var(--line); } @media (max-width:600px) { #map { height:420px; } }
+  .legend { background:var(--card); color:var(--ink); padding:8px 10px; border-radius:6px; border:1px solid var(--line); font-size:12px; line-height:1.5; }
+  .legend i { display:inline-block; width:14px; height:10px; margin-right:6px; vertical-align:-1px; }
+  .leaflet-tooltip { font-size:12.5px; }
 </style>
 </head>
 <body>
@@ -50,6 +56,17 @@
   <div class="card">
     <h2>Key takeaways</h2>
     <ul class="insights" id="insights"></ul>
+  </div>
+
+  <div class="card">
+    <h2>Precinct growth map</h2>
+    <div class="controls" style="margin-top:4px">
+      <button class="tog mtog on" data-m="m12pct">12-mo % change</button>
+      <button class="tog mtog" data-m="m12abs">12-mo net gain</button>
+      <button class="tog mtog" data-m="m3pct">3-mo % change</button>
+    </div>
+    <div id="map"></div>
+    <p class="note" style="margin:8px 0 0">Click a precinct to see its trend. A few precincts are split between VA-01 and another district; the full precinct is drawn, but only its VA-01 voters are counted. Boundaries are the 2025 statewide precinct file.</p>
   </div>
 
   <div class="card">
@@ -132,7 +149,7 @@ function init() {
   ].map(([l, v, h]) => `<div class="card kpi"><div class="label">${l}</div><div class="val">${v}</div><div class="hint">${h}</div></div>`).join("");
   insights(); trend(); leaders();
   const sel = $("loc"); D.localities.forEach(l => sel.add(new Option(l.locality, l.locality)));
-  table(); locTable();
+  table(); locTable(); initMap();
 }
 
 function insights() {
@@ -221,7 +238,46 @@ function locTable() {
 }
 
 function bind(t) { t.querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === "name" || k === "loc" ? 1 : -1); sortKey = k; table(); locTable(); }); }
-document.querySelectorAll("button.tog").forEach(b => b.onclick = () => { document.querySelectorAll("button.tog").forEach(x => x.classList.remove("on")); b.classList.add("on"); filt = b.dataset.f; table(); });
+let map, geo, mMetric = "m12pct";
+const mval = (p, m) => m === "m12pct" ? p.total.m12?.pct : m === "m12abs" ? p.total.m12?.abs : p.total.m3?.pct;
+function breaks(m) {
+  const v = D.precincts.map(p => mval(p, m)).filter(x => x != null && x > 0).sort((a, b) => a - b);
+  const q = f => v[Math.min(v.length - 1, Math.floor(f * v.length))];
+  return [q(.2), q(.4), q(.6), q(.8), q(.95)];
+}
+const BLUES = ["#dbe7f3", "#b3cde6", "#7fa9d3", "#4a80bd", "#2a5d9a", "#153e70"];
+function color(v, b) { if (v == null) return "#ccc"; if (v < 0) return "#d9837f"; let i = 0; while (i < b.length && v > b[i]) i++; return BLUES[i]; }
+function initMap() {
+  if (!window.L) { $("map").innerHTML = '<p class="note" style="padding:12px">Map unavailable.</p>'; return; }
+  map = L.map("map", { scrollWheelZoom: false, attributionControl: true });
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", { maxZoom: 15, attribution: "&copy; OpenStreetMap, &copy; CARTO" }).addTo(map);
+  fetch("precincts.geojson").then(r => r.json()).then(gj => {
+    const byKey = Object.fromEntries(D.precincts.map(p => [p.key, p]));
+    geo = L.geoJSON(gj, { style: f => sty(byKey[f.properties.key]), onEachFeature: (f, layer) => {
+      const p = byKey[f.properties.key]; if (!p) return;
+      layer.bindTooltip(() => `<b>${p.precinct}</b> · ${p.locality}<br>${fmt(p.total.latest)} voters<br>${W()}: ${p.total.m12 ? (p.total.m12.abs > 0 ? "+" : "") + fmt(p.total.m12.abs) + " (" + pct(p.total.m12.pct) + ")" : "–"}${p.tags.length ? "<br>" + p.tags.join(", ") : ""}`, { sticky: true });
+      layer.on({ click: () => show(p.key, true), mouseover: e => e.target.setStyle({ weight: 2.5, color: "#111" }), mouseout: e => geo.resetStyle(e.target) });
+    } }).addTo(map);
+    geo.byKey = byKey; map.fitBounds(geo.getBounds(), { padding: [10, 10] }); legend();
+  });
+}
+let mBreaks;
+function sty(p) { mBreaks = mBreaks || breaks(mMetric); return { fillColor: color(p ? mval(p, mMetric) : null, mBreaks), fillOpacity: .78, color: "#fff", weight: .6 }; }
+let leg;
+function legend() {
+  leg && leg.remove(); leg = L.control({ position: "bottomright" });
+  leg.onAdd = () => { const el = L.DomUtil.create("div", "legend"), b = mBreaks, f = mMetric === "m12abs" ? v => "+" + Math.round(v) : v => "+" + v.toFixed(1) + "%";
+    const lo = [0, ...b];
+    el.innerHTML = `<b>${{ m12pct: W() + " % change", m12abs: W() + " net gain", m3pct: "3-mo % change" }[mMetric]}</b><br>` +
+      BLUES.map((c, i) => `<i style="background:${c}"></i>${i === BLUES.length - 1 ? "> " + f(b[b.length - 1]) : (i ? f(lo[i]) : "0") + " – " + f(b[i])}`).join("<br>") + `<br><i style="background:#d9837f"></i>Decline`;
+    return el; };
+  leg.addTo(map);
+}
+document.querySelectorAll("button.mtog").forEach(b => b.onclick = () => {
+  document.querySelectorAll("button.mtog").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  mMetric = b.dataset.m; mBreaks = breaks(mMetric); if (geo) { geo.setStyle(f => sty(geo.byKey[f.properties.key])); legend(); } });
+
+document.querySelectorAll("button.tog:not(.mtog)").forEach(b => b.onclick = () => { document.querySelectorAll("button.tog:not(.mtog)").forEach(x => x.classList.remove("on")); b.classList.add("on"); filt = b.dataset.f; table(); });
 $("q").oninput = table; $("loc").onchange = table;
 </script>
 </body>
